@@ -83,7 +83,7 @@ h3{font-size:20px;font-weight:600}
 .btn2{background:var(--paper);color:var(--brown);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
 .kicker{text-align:center;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:13px;color:var(--sage);margin:0 0 6px}
 #paperbacks{padding:60px 0 20px}
-.pbgrid{grid-template-columns:repeat(2,minmax(0,300px));justify-content:center}
+.pbgrid{grid-template-columns:repeat(3,minmax(0,300px));justify-content:center}
 .divider{text-align:center;border-top:2px dashed var(--line);margin-top:50px;padding-top:40px}
 .divider p:not(.kicker){color:var(--brown-l);margin:0}
 .divider .kicker{font-size:15px}
@@ -96,7 +96,7 @@ h3{font-size:20px;font-weight:600}
 button.btn{border:0;cursor:pointer}
 @media (max-width:820px){
   .nav{flex-wrap:wrap;justify-content:center;gap:10px}
-  .pbgrid{grid-template-columns:repeat(2,1fr)}
+  .pbgrid{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:520px){
   .navgroup{gap:10px;padding:4px 12px}
